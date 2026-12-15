@@ -1,0 +1,11 @@
+{
+  "name": "simulink-tidy",
+  "owner": { "name": "ThaiHoaBKDN" },
+  "plugins": [
+    {
+      "name": "simulink-tidy",
+      "source": "./",
+      "description": "Make Simulink diagrams easy to read and prove it with counted layout metrics."
+    }
+  ]
+}

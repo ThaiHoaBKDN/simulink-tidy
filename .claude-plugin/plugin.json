@@ -1,0 +1,8 @@
+{
+  "name": "simulink-tidy",
+  "version": "1.0.0",
+  "description": "Make Simulink diagrams easy to read (rows, straight lines, no crossings, compact logging) and prove it with counted layout metrics.",
+  "author": { "name": "ThaiHoaBKDN" },
+  "license": "MIT",
+  "keywords": ["simulink", "matlab", "layout", "readability"]
+}
